@@ -1,1 +1,1 @@
-print 12jk
+\\print 12jktry
