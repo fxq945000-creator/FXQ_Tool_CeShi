@@ -15,8 +15,8 @@ git init
 ## 步骤2：配置Git用户信息
 
 ```bash
-git config --global user.name "你的GitHub用户名"
-git config --global user.email "你的GitHub邮箱"
+git config --global user.name "fxq945000-creator"
+git config --global user.email "fxq945000@gmail.com"
 ```
 
 ## 步骤3：添加文件到暂存区
